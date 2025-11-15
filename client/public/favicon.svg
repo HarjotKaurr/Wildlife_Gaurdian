@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="8" fill="#0F9D58"/>
+  <!-- Paw pad -->
+  <ellipse cx="32" cy="39" rx="11" ry="9" fill="#FFFFFF"/>
+  <!-- Toes -->
+  <ellipse cx="21" cy="25" rx="4.5" ry="6" transform="rotate(-20 21 25)" fill="#FFFFFF"/>
+  <ellipse cx="29" cy="20" rx="4.5" ry="6" transform="rotate(-5 29 20)" fill="#FFFFFF"/>
+  <ellipse cx="35" cy="20" rx="4.5" ry="6" transform="rotate(5 35 20)" fill="#FFFFFF"/>
+  <ellipse cx="43" cy="25" rx="4.5" ry="6" transform="rotate(20 43 25)" fill="#FFFFFF"/>
+  <!-- Subtle shadow to make it pop -->
+  <g opacity="0.08" fill="#000000">
+    <ellipse cx="32" cy="44" rx="10" ry="4"/>
+  </g>
+</svg>

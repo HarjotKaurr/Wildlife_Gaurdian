@@ -1,0 +1,310 @@
+SPECIFIC UI CHANGES NEEDED
+1. Logo/Header (Image 1 - Top)
+Current: "MYTHICAL MYSFITS" with colorful creature decorations
+Change to: "WILDLIFE GUARDIAN"
+
+Keep the same playful font style but use earth tones
+Replace creature decorations with subtle nature elements (leaf, paw print)
+Color scheme: Dark green/brown text instead of multicolor
+
+2. Navigation Dropdowns (Image 1)
+Current: "GoodEvil▼" | "LawfulChaotic▼" | "View: All"
+Change to:
+
+"GoodEvil▼" → "Conservation Status▼"
+
+Options: All Status | Critical | Endangered | Vulnerable | Near Threatened
+
+
+"LawfulChaotic▼" → "Habitat Type▼"
+
+Options: All Habitats | Savanna | Forest | Ocean | Arctic | Mountain
+
+
+"View: All" → "Region: All▼"
+
+Options: All Regions | Africa | Asia | Americas | Arctic | Oceania
+
+
+
+3. Creature Cards (Image 1 - Grid Layout)
+Keep the same card structure exactly:
+
+Same card size and borders
+Same image placement
+Same button position
+Same heart icon (like/favorite)
+
+Update content within each card:
+Current FieldNew FieldExampleName (e.g., "Haxia")Species Common Name"African Elephant"Species: [value]Scientific Name:Loxodonta africana (in italics)Good/Evil: [value]Status:Endangered (with color badge)Lawful/Chaotic: [value]Habitat:Savanna, East Africa"View Profile" button"View Species" buttonSame blue color
+Color Coding for Status Badges:
+
+🔴 Critical - Red (#DC143C)
+🟠 Endangered - Orange (#FF8C00)
+🟡 Vulnerable - Yellow/Gold (#FFD700)
+🟢 Near Threatened - Light Green (#90EE90)
+
+4. Profile Modal (Image 2)
+Current: "Mysfit Profile"
+Change to: "Species Profile"
+Field Updates:
+CurrentNewExample ValueName: GaryCommon Name:African ElephantSpecies: KrakenScientific Name:Loxodonta africanaGood/Evil: NeutralConservation Status:EndangeredLawful/Chaotic: ChaoticPrimary Habitat:African SavannaAge: 159Population Est.:~415,000 remaining(Long description)About This Species:[Educational description about elephants]Primary Threats:Poaching, Habitat LossConservation Partner:World Wildlife Fund (WWF)"View on AWS" button"Sponsor Now" buttonSame blue color"Cancel" button"Close" buttonKeep gray
+5. Login Modal (Image 3)
+Current: "Login to Mythical Mysfits"
+Change to: "Login to Wildlife Guardian"
+Keep everything else identical:
+
+Same form layout
+Same input fields
+Same button style
+"Register here" link stays the same
+
+6. Email Verification Page (Image 4)
+Current: "MYTHICAL MYSFITS" header
+Change to: "WILDLIFE GUARDIAN" header
+Text updates:
+
+Keep the confirmation flow exactly the same
+Update header branding only
+
+
+ANIMAL DATA - JSON Format
+Here's the complete data for 9 animals to replace the mythical creatures, formatted to match your existing data structure:
+json[
+  {
+    "id": "elephant-001",
+    "name": "African Elephant",
+    "scientificName": "Loxodonta africana",
+    "species": "African Elephant",
+    "age": "60 years (avg lifespan)",
+    "conservationStatus": "Endangered",
+    "habitat": "African Savanna",
+    "region": "East & Southern Africa",
+    "population": "415,000",
+    "primaryThreats": "Poaching, Habitat Loss",
+    "conservationPartner": "World Wildlife Fund (WWF)",
+    "description": "African elephants are the largest land animals on Earth. They play a crucial role in maintaining the biodiversity of their ecosystems by dispersing seeds and creating water holes. Despite their size, these gentle giants face severe threats from ivory poaching and human-wildlife conflict. Your sponsorship helps fund anti-poaching patrols and community education programs.",
+    "imageUrl": "images/african-elephant.jpg",
+    "thumbImageUrl": "images/african-elephant-thumb.jpg",
+    "sponsorshipTier": "Silver",
+    "monthlyImpact": "$50 supports anti-poaching patrols for one week"
+  },
+  {
+    "id": "tiger-001",
+    "name": "Bengal Tiger",
+    "scientificName": "Panthera tigris tigris",
+    "species": "Bengal Tiger",
+    "age": "15 years (avg lifespan)",
+    "conservationStatus": "Endangered",
+    "habitat": "Tropical Forest",
+    "region": "Indian Subcontinent",
+    "population": "2,500",
+    "primaryThreats": "Poaching, Habitat Fragmentation",
+    "conservationPartner": "Wildlife Conservation Society",
+    "description": "Bengal tigers are apex predators that help maintain the balance of their forest ecosystems. With fewer than 2,500 remaining in the wild, they face critical threats from poaching for their body parts and loss of prey species. Conservation efforts focus on protecting forest corridors and reducing human-tiger conflict in border communities.",
+    "imageUrl": "images/bengal-tiger.jpg",
+    "thumbImageUrl": "images/bengal-tiger-thumb.jpg",
+    "sponsorshipTier": "Gold",
+    "monthlyImpact": "$100 funds habitat corridor protection"
+  },
+  {
+    "id": "panda-001",
+    "name": "Giant Panda",
+    "scientificName": "Ailuropoda melanoleuca",
+    "species": "Giant Panda",
+    "age": "20 years (avg lifespan)",
+    "conservationStatus": "Vulnerable",
+    "habitat": "Bamboo Forest",
+    "region": "Central China",
+    "population": "1,864",
+    "primaryThreats": "Habitat Loss, Low Birth Rate",
+    "conservationPartner": "WWF International",
+    "description": "Giant pandas are conservation icons and umbrella species—protecting them helps preserve entire ecosystems. Recent conservation efforts have upgraded their status from Endangered to Vulnerable, but they still depend on bamboo forests that are fragmented by human development. Your support helps maintain protected reserves and wildlife corridors.",
+    "imageUrl": "images/giant-panda.jpg",
+    "thumbImageUrl": "images/giant-panda-thumb.jpg",
+    "sponsorshipTier": "Silver",
+    "monthlyImpact": "$50 protects 10 acres of bamboo forest"
+  },
+  {
+    "id": "turtle-001",
+    "name": "Green Sea Turtle",
+    "scientificName": "Chelonia mydas",
+    "species": "Green Sea Turtle",
+    "age": "80 years (avg lifespan)",
+    "conservationStatus": "Endangered",
+    "habitat": "Coastal Waters",
+    "region": "Tropical & Subtropical Oceans",
+    "population": "Unknown (declining)",
+    "primaryThreats": "Fishing Nets, Plastic Pollution",
+    "conservationPartner": "Ocean Conservancy",
+    "description": "Green sea turtles are vital to ocean health, grazing on seagrass beds and helping maintain coral reef ecosystems. They face threats from accidental capture in fishing gear, marine plastic pollution, and loss of nesting beaches. Conservation efforts include protecting nesting sites and working with fishing communities to use turtle-safe equipment.",
+    "imageUrl": "images/green-sea-turtle.jpg",
+    "thumbImageUrl": "images/green-sea-turtle-thumb.jpg",
+    "sponsorshipTier": "Bronze",
+    "monthlyImpact": "$25 protects nesting beaches from disturbance"
+  },
+  {
+    "id": "gorilla-001",
+    "name": "Mountain Gorilla",
+    "scientificName": "Gorilla beringei beringei",
+    "species": "Mountain Gorilla",
+    "age": "35 years (avg lifespan)",
+    "conservationStatus": "Endangered",
+    "habitat": "Mountain Forest",
+    "region": "Central Africa (Uganda, Rwanda, DRC)",
+    "population": "1,063",
+    "primaryThreats": "Habitat Loss, Poaching, Disease",
+    "conservationPartner": "Dian Fossey Gorilla Fund",
+    "description": "Mountain gorillas are one of conservation's greatest success stories—their population has slowly increased thanks to intensive protection efforts. These gentle primates live in high-altitude forests and face threats from habitat encroachment and disease transmission from humans. Ecotourism and ranger patrols are key to their survival.",
+    "imageUrl": "images/mountain-gorilla.jpg",
+    "thumbImageUrl": "images/mountain-gorilla-thumb.jpg",
+    "sponsorshipTier": "Gold",
+    "monthlyImpact": "$100 funds ranger patrols and veterinary care"
+  },
+  {
+    "id": "leopard-001",
+    "name": "Snow Leopard",
+    "scientificName": "Panthera uncia",
+    "species": "Snow Leopard",
+    "age": "12 years (avg lifespan)",
+    "conservationStatus": "Vulnerable",
+    "habitat": "Mountain Ranges",
+    "region": "Central & South Asia",
+    "population": "4,000-6,500",
+    "primaryThreats": "Poaching, Climate Change",
+    "conservationPartner": "Snow Leopard Trust",
+    "description": "Known as the 'ghost of the mountains,' snow leopards inhabit some of the most remote and harsh terrain on Earth. Climate change is reducing their alpine habitat, while retaliatory killings occur when they prey on livestock. Conservation work focuses on community-based livestock insurance programs and reducing human-wildlife conflict.",
+    "imageUrl": "images/snow-leopard.jpg",
+    "thumbImageUrl": "images/snow-leopard-thumb.jpg",
+    "sponsorshipTier": "Silver",
+    "monthlyImpact": "$50 supports community livestock programs"
+  },
+  {
+    "id": "orangutan-001",
+    "name": "Bornean Orangutan",
+    "scientificName": "Pongo pygmaeus",
+    "species": "Bornean Orangutan",
+    "age": "45 years (avg lifespan)",
+    "conservationStatus": "Critically Endangered",
+    "habitat": "Tropical Rainforest",
+    "region": "Borneo",
+    "population": "104,700",
+    "primaryThreats": "Palm Oil Plantations, Illegal Pet Trade",
+    "conservationPartner": "Orangutan Foundation International",
+    "description": "Bornean orangutans are critically endangered great apes that share 97% of our DNA. Massive deforestation for palm oil production has destroyed 80% of their habitat in the past 20 years. Rehabilitation centers rescue orphaned orangutans, while forest protection programs work to preserve remaining primary rainforest.",
+    "imageUrl": "images/bornean-orangutan.jpg",
+    "thumbImageUrl": "images/bornean-orangutan-thumb.jpg",
+    "sponsorshipTier": "Gold",
+    "monthlyImpact": "$100 rescues and rehabilitates orphaned orangutans"
+  },
+  {
+    "id": "whale-001",
+    "name": "Blue Whale",
+    "scientificName": "Balaenoptera musculus",
+    "species": "Blue Whale",
+    "age": "90 years (avg lifespan)",
+    "conservationStatus": "Endangered",
+    "habitat": "Open Ocean",
+    "region": "All Major Oceans",
+    "population": "10,000-25,000",
+    "primaryThreats": "Ship Strikes, Climate Change",
+    "conservationPartner": "Marine Conservation Institute",
+    "description": "Blue whales are the largest animals ever known to have lived on Earth. Once hunted to near extinction, they are slowly recovering but still face threats from ship collisions, ocean noise pollution, and declining krill populations due to climate change. Conservation efforts include shipping lane modifications and marine protected areas.",
+    "imageUrl": "images/blue-whale.jpg",
+    "thumbImageUrl": "images/blue-whale-thumb.jpg",
+    "sponsorshipTier": "Gold",
+    "monthlyImpact": "$100 funds ocean research and protection zones"
+  },
+  {
+    "id": "polarbear-001",
+    "name": "Polar Bear",
+    "scientificName": "Ursus maritimus",
+    "species": "Polar Bear",
+    "age": "25 years (avg lifespan)",
+    "conservationStatus": "Vulnerable",
+    "habitat": "Arctic Sea Ice",
+    "region": "Arctic Circle",
+    "population": "22,000-31,000",
+    "primaryThreats": "Climate Change, Sea Ice Loss",
+    "conservationPartner": "Polar Bears International",
+    "description": "Polar bears are iconic symbols of climate change impacts. As Arctic sea ice melts earlier and forms later each year, these apex predators have less time to hunt seals—their primary food source. This leads to malnutrition and reduced reproduction rates. Conservation focuses on climate action and protecting critical denning areas.",
+    "imageUrl": "images/polar-bear.jpg",
+    "thumbImageUrl": "images/polar-bear-thumb.jpg",
+    "sponsorshipTier": "Silver",
+    "monthlyImpact": "$50 supports Arctic habitat monitoring"
+  }
+]
+
+FILTER/DROPDOWN VALUES
+Conservation Status Options:
+json{
+  "filters": {
+    "conservationStatus": [
+      { "value": "all", "label": "All Status", "color": "#888888" },
+      { "value": "critical", "label": "Critically Endangered", "color": "#DC143C" },
+      { "value": "endangered", "label": "Endangered", "color": "#FF8C00" },
+      { "value": "vulnerable", "label": "Vulnerable", "color": "#FFD700" },
+      { "value": "near-threatened", "label": "Near Threatened", "color": "#90EE90" }
+    ],
+    "habitat": [
+      { "value": "all", "label": "All Habitats" },
+      { "value": "savanna", "label": "Savanna" },
+      { "value": "forest", "label": "Forest" },
+      { "value": "ocean", "label": "Ocean/Marine" },
+      { "value": "arctic", "label": "Arctic" },
+      { "value": "mountain", "label": "Mountain" }
+    ],
+    "region": [
+      { "value": "all", "label": "All Regions" },
+      { "value": "africa", "label": "Africa" },
+      { "value": "asia", "label": "Asia" },
+      { "value": "americas", "label": "Americas" },
+      { "value": "arctic", "label": "Arctic" },
+      { "value": "oceania", "label": "Oceania" }
+    ]
+  }
+}
+
+COLOR PALETTE (Keep UI Colors, Update Accents)
+Keep these colors from current UI:
+
+Primary Blue (buttons): #007BFF ✓ (keep as-is)
+Teal (login/register): #17A2B8 ✓ (keep as-is)
+White backgrounds: #FFFFFF ✓
+Card borders: #FFD700 (yellow/gold) → Change to #8B7355 (earthy brown)
+
+Add nature accent colors:
+
+Forest Green: #2D5016 (for headers)
+Earth Brown: #8B4513 (for text accents)
+Status badges: See table above
+
+
+BUTTON TEXT UPDATES
+Current TextNew Text"View Profile""View Species""View on AWS""Sponsor Now""Login to Mythical Mysfits""Login to Wildlife Guardian""Register here""Register here" ✓ (keep)
+
+IMAGE REQUIREMENTS
+You'll need 9 high-quality animal photos:
+
+African Elephant (savanna background)
+Bengal Tiger (forest background)
+Giant Panda (bamboo forest)
+Green Sea Turtle (underwater)
+Mountain Gorilla (forest)
+Snow Leopard (mountain/snow)
+Bornean Orangutan (rainforest)
+Blue Whale (ocean)
+Polar Bear (arctic ice)
+
+Image specs:
+
+Full size: 800x600px (for modal)
+Thumbnail: 300x300px (for cards)
+Format: JPG or PNG
+Style: Professional wildlife photography, natural settings
+
+Free image sources:
+
+Unsplash: https://unsplash.com/s/photos/wildlife
+Pexels: https://www.pexels.com/search/endangered-animals/
+Pixabay: https://pixabay.com/images/search/wildlife/
